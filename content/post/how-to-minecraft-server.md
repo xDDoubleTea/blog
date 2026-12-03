@@ -313,7 +313,7 @@ services:
 在剛剛的`docker-compose.yml`中，加入一個block
 
 ```yaml
-latest-survival-backup:
+mc-backup:
   image: itzg/mc-backup
   container_name: mc-backup
   restart: unless-stopped
