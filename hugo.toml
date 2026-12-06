@@ -91,6 +91,7 @@ url = 'mailto:susamogus@hoshiyomi-dev.work'
 enabled = true
 title = "Blog兼廢文專區"
 subtitle = "I play Blue Archive"
+imageUrl = "https://blog-assets.hoshiyomi-dev.work/avatar.png"
 
 [[params.profileMode.buttons]]
 name = "Posts"
