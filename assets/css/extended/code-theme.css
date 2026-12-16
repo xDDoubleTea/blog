@@ -1,0 +1,15 @@
+/* Code blocks follow the light/dark toggle. PaperMod keeps them dark in both
+   themes (--code-block-bg and a fixed text color); in light mode use the
+   catppuccin-latte background and text from css/includes/chroma-styles.css.
+   :root[data-theme="dark"] in theme-vars.css outranks :root, so dark mode
+   keeps PaperMod's values. */
+:root {
+    --code-block-bg: #eff1f5;
+    --code-block-fg: #4c4f69;
+}
+:root[data-theme="dark"] {
+    --code-block-fg: rgb(213, 213, 214);
+}
+.md-content pre code {
+    color: var(--code-block-fg);
+}

@@ -1,0 +1,106 @@
+/* GitHub Gist embeds (layouts/_shortcodes/gist.html).
+   GitHub's embed CSS is light-only. Colors here match the site's code blocks:
+   catppuccin-latte in light mode, catppuccin-macchiato in dark mode (see
+   css/includes/chroma-styles.css), so the embed switches with the toggle.
+   Every selector starts with .gist-embed .gist to outrank GitHub's .gist
+   rules, which load later. */
+.gist-embed {
+    --g-bg: var(--code-block-bg);
+    --g-fg: #4c4f69;
+    --g-muted: #8c8fa1;
+    --g-comment: #9ca0b0;
+    --g-keyword: #8839ef;
+    --g-constant: #fe640b;
+    --g-function: #1e66f5;
+    --g-string: #40a02b;
+    --g-regex: #179299;
+    --g-variable: #dc8a78;
+    --g-entity: #df8e1d;
+    --g-deleted: #d20f39;
+    margin: 1.2em 0;
+}
+:root[data-theme="dark"] .gist-embed {
+    --g-fg: #cad3f5;
+    --g-muted: #8087a2;
+    --g-comment: #6e738d;
+    --g-keyword: #c6a0f6;
+    --g-constant: #f5a97f;
+    --g-function: #8aadf4;
+    --g-string: #a6da95;
+    --g-regex: #8bd5ca;
+    --g-variable: #f4dbd6;
+    --g-entity: #eed49f;
+    --g-deleted: #ed8796;
+}
+
+.gist-embed .gist {
+    --fgColor-default: var(--g-fg);
+    --fgColor-muted: var(--g-muted);
+    --bgColor-default: var(--g-bg);
+    --borderColor-default: var(--border);
+    font-size: 0.85em;
+}
+
+.gist-embed .gist .gist-file {
+    margin: 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.gist-embed .gist .gist-data,
+.gist-embed .gist .blob-wrapper,
+.gist-embed .gist .highlight,
+.gist-embed .gist .blob-wrapper table tr,
+.gist-embed .gist .blob-wrapper table tr:nth-child(2n) {
+    background: var(--g-bg);
+    border: 0;
+}
+.gist-embed .gist .file { margin: 0 !important; }
+.gist-embed .gist table td { border: 0; }
+
+.gist-embed .gist .blob-code-inner { color: var(--g-fg); }
+.gist-embed .gist .blob-num { color: var(--g-muted); }
+.gist-embed .gist .blob-num:hover { color: var(--g-fg); }
+
+/* Footer bar ("hosted with ❤ by GitHub", view raw) */
+.gist-embed .gist .gist-meta {
+    background: var(--entry);
+    color: var(--secondary);
+    border-top: 1px solid var(--border);
+}
+.gist-embed .gist .gist-meta a { color: var(--primary); }
+
+/* "Hidden or bidirectional Unicode" banner */
+.gist-embed .gist .flash-warn {
+    background: color-mix(in srgb, rgb(210, 153, 34) 15%, var(--theme));
+    color: var(--primary);
+    border-color: var(--border);
+}
+.gist-embed .gist .flash-warn .btn {
+    background: var(--entry);
+    color: var(--primary);
+    border-color: var(--border);
+}
+
+/* Syntax colors: GitHub pl-* classes mapped to the chroma classes' colors */
+.gist-embed .gist .pl-c { color: var(--g-comment); font-style: italic; }
+.gist-embed .gist .pl-k,
+.gist-embed .gist .pl-ent { color: var(--g-keyword); }
+.gist-embed .gist .pl-c1,
+.gist-embed .gist .pl-mh { color: var(--g-constant); }
+.gist-embed .gist .pl-en,
+.gist-embed .gist .pl-cce { color: var(--g-function); }
+.gist-embed .gist .pl-s,
+.gist-embed .gist .pl-pds,
+.gist-embed .gist .pl-pse,
+.gist-embed .gist .pl-mi1 { color: var(--g-string); }
+.gist-embed .gist .pl-sr { color: var(--g-regex); }
+.gist-embed .gist .pl-v,
+.gist-embed .gist .pl-smw { color: var(--g-variable); }
+.gist-embed .gist .pl-e,
+.gist-embed .gist .pl-mb { color: var(--g-entity); }
+.gist-embed .gist .pl-md { color: var(--g-deleted); }
+.gist-embed .gist .pl-smi,
+.gist-embed .gist .pl-kos,
+.gist-embed .gist .pl-s1 { color: var(--g-fg); }
