@@ -11,6 +11,19 @@ jobs:
         with:
           submodules: recursive
 
+      # CJK/Latin spacing in posts (fix locally with: autocorrect --fix content/post/*.md).
+      # Pinned to the local version so CI and local results match.
+      - name: Lint posts with AutoCorrect
+        run: |
+          v=2.16.3
+          f=autocorrect-linux-amd64.tar.gz
+          url=https://github.com/huacnlee/autocorrect/releases/download/v$v
+          curl -fsSLO "$url/$f"
+          curl -fsSLO "$url/$f.sha256"
+          echo "$(cut -d' ' -f1 "$f.sha256")  $f" | sha256sum -c -
+          tar xzf "$f" autocorrect
+          ./autocorrect --lint content/post/
+
       - name: Install Hugo
         uses: peaceiris/actions-hugo@v3
         with:

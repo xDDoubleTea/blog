@@ -16,7 +16,7 @@ tags = ['python', 'discord.py', 'rate-limit']
 
 ## What Happened
 
-After a staff member confirmed closing a ticket, the bot sometimes sat on 「正在生成頻道紀錄以及傳送回饋單給顧客...」 for up to 10 minutes before the after-close buttons appeared. The owner reported it too.
+After a staff member confirmed closing a ticket, the bot sometimes sat on「正在生成頻道紀錄以及傳送回饋單給顧客...」for up to 10 minutes before the after-close buttons appeared. The owner reported it too.
 
 On 2026-10-04, a ticket closed at 20:02 only finished at 20:12:45. There was **nothing** in the logs: no error, no warning.
 

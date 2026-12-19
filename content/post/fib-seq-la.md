@@ -133,7 +133,7 @@ $$
 \end{align*}
 $$
 
-接下來要證明$\phi$是一對一且映成，我們就用傳統的檢驗方法，不用什麼$\ker\{\phi\}$或是rank-nullity theorem。
+接下來要證明$\phi$是一對一且映成，我們就用傳統的檢驗方法，不用什麼$\ker\{\phi\}$或是 rank-nullity theorem。
 
 設$W$中兩數列$\{a_n\},\{b_n\}$滿足
 

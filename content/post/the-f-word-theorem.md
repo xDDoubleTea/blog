@@ -95,7 +95,7 @@ $$
 2. $d(x,y)=d(y,x)$
 3. $d(x,z)+d(z,y)\ge d(x,y)$
 
-則我們說$d$是$X$上的一個*距離(metric)*，且將序對$(X,d)$稱為*距離空間(metric space)*，通常寫為$X$。
+則我們說$d$是$X$上的一個*距離 (metric)*，且將序對$(X,d)$稱為*距離空間 (metric space)*，通常寫為$X$。
 
 ### 範例
 
@@ -144,7 +144,7 @@ $$
 3. 開集合的有限交集都是開集合
 4. 緊緻集的閉子集都是緊緻集
 
-## F word定理
+## F word 定理
 
 設$X$跟$Y$都是距離空間，且$f:X\to Y$是一個連續函數，那麼以下敘述成立：
 
@@ -153,15 +153,15 @@ $$
 3. 對於任意$X$中的連通集$C$，$f(C)$是$Y$中的連通集
 4. 對於任意$X$中的緊緻集$K$，$f(K)$是$Y$中的緊緻集
 
-> 符號特別排列成這樣，所以稱為F word定理
+> 符號特別排列成這樣，所以稱為 F word 定理
 
 > 1. 2. 跟連續性等價。3. 4. 需要加條件才能等價
 
 ### 證明
 
-證明連續性跟2.是等價的之後，再利用3來證明其他的
+證明連續性跟 2.是等價的之後，再利用 3 來證明其他的
 
-{{<collapse summary="連續性推得2">}}
+{{<collapse summary="連續性推得 2">}}
 
 假設$f$是連續的，且設$U\subset Y$是開集合。
 
@@ -180,13 +180,13 @@ $$
 
 {{</collapse>}}
 
-{{<collapse summary="2推得連續性">}}
+{{<collapse summary="2 推得連續性">}}
 假設任意$Y$中開集合$U$，我們都能推得$f^{-1}(U)$是$X$中的開集合，並且設$x_0\in X$。此時給定$\varepsilon>0$，我們就知道
 
 - $U:=B_\varepsilon(f(x_0))$是開集合
 - 根據假設$f^{-1}(U)$就是開集合
 
-可以發現，$x_0\in f^{-1}(U)$， 因為根據定義$f(x_0)\in U$，於是，存在$\delta>0$，使得$B_\delta(x_0)\subset f^{-1}(U)$。
+可以發現，$x_0\in f^{-1}(U)$，因為根據定義$f(x_0)\in U$，於是，存在$\delta>0$，使得$B_\delta(x_0)\subset f^{-1}(U)$。
 
 由定理：對任意函數$g:A\to B$，只要$E\subset B$，則$g(g^{-1}(E))\subset E$，可知$f(B_\delta(x_0))\subset f(f^{-1}(U))\subset U=B_\varepsilon(f(x_0))$
 意思就是只要$x\in B_\delta(x_0)$，則$f(x)\in B_\varepsilon(f(x_0))$。因為$x_0$是任取的，所以根據定義，$f$在$X$上連續。
@@ -195,7 +195,7 @@ $$
 
 ---
 
-{{<collapse summary="2推得1">}}
+{{<collapse summary="2 推得 1">}}
 
 假設任意$Y$中開集合$U$，我們都能推得$f^{-1}(U)$是$X$中的開集合。因為$Y-U$是閉集合，且
 
@@ -211,7 +211,7 @@ $$
 
 ---
 
-{{<collapse summary="2推得3">}}
+{{<collapse summary="2 推得 3">}}
 
 假設任意$Y$中開集合$U$，我們都能推得$f^{-1}(U)$是$X$中的開集合。假設$C\subset X$是連通集合，顯然的，$C=\varnothing$則$f(C)=\varnothing$是連通集合。如果$C\neq\varnothing$，並且$f(C)$不是連通集合，那麼就存在兩個非空開集合$U,V$，使得$U\cup V=f(C)$以及$U\cap V=\varnothing$。
 
@@ -246,7 +246,7 @@ $$
 {{</collapse>}}
 
 ---
-{{<collapse summary="2推得4">}}
+{{<collapse summary="2 推得 4">}}
 
 假設任意$Y$中開集合$U$，我們都能推得$f^{-1}(U)$是$X$中的開集合。設$K$是$X$中的一個緊緻集合，並且$\{U_i\}_{i\in I}$是$f(K)$的一個開覆蓋。因為
 

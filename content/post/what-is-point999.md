@@ -1,8 +1,8 @@
 ---
 date: "2026-11-26T16:41:17+08:00"
 draft: false
-title: "所以0.9循環到底是不是1"
-description: "所以0.9循環到底是不是1"
+title: "所以 0.9 循環到底是不是 1"
+description: "所以 0.9 循環到底是不是 1"
 # cover:
 #   image: ""
 #   alt: ""
@@ -11,9 +11,9 @@ tags: ["math", "topology"]
 # series: []
 ---
 
-# 0.9循環是什麼
+# 0.9 循環是什麼
 
-數學都應該從定義或公理開始，我們得要先定義好什麼叫做0.9循環。
+數學都應該從定義或公理開始，我們得要先定義好什麼叫做 0.9 循環。
 
 以$0.\bar{9}$表示無限循環小數$0.999999\dots$，我們定義其值為序列
 
@@ -176,7 +176,7 @@ $$
 d(x,y)=\begin{cases}1,&\text{if }x\neq y\\0,&\text{if }x=y\end{cases}
 $$
 
-那麼，$d$就會是一個距離，稱為*離散度量(discrete metric)*。直觀上來看，離散度量是將每個點都無條件視為不一樣，並且都隔了$1$這麼多的距離。
+那麼，$d$就會是一個距離，稱為*離散度量 (discrete metric)*。直觀上來看，離散度量是將每個點都無條件視為不一樣，並且都隔了$1$這麼多的距離。
 
 ---
 
@@ -293,7 +293,7 @@ $$
 
 ### 所以什麼叫做比較細的拓樸？
 
-設$X$為一個非空集合，其上有兩個拓樸$\mathcal{T},\mathcal{T}'$。我們說拓樸$\mathcal{T}'$比$\mathcal{T}$還要*細(Finer)*，如果$\mathcal{T}'\supset\mathcal{T}$。
+設$X$為一個非空集合，其上有兩個拓樸$\mathcal{T},\mathcal{T}'$。我們說拓樸$\mathcal{T}'$比$\mathcal{T}$還要*細 (Finer)*，如果$\mathcal{T}'\supset\mathcal{T}$。
 
 **定理**
 

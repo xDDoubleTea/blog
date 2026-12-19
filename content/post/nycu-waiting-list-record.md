@@ -44,7 +44,7 @@ series: ["研究所推甄"]
 
 ### 2026-11-17T18:53:32+08:00
 
-{{<collapse summary="報到狀況（只有6/7人報到）">}}
+{{<collapse summary="報到狀況（只有 6/7 人報到）">}}
 
 ![報到狀況](https://blog-assets.hoshiyomi-dev.work/nycu-waitlist-2026-11-17.png)
 
@@ -52,7 +52,7 @@ series: ["研究所推甄"]
 
 ### 2026-11-18T14:15:19+08:00
 
-[116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第1階段備取生名單及報到注意事項 - 國立陽明交通大學資訊工程學系](https://www.cs.nycu.edu.tw/announcements/detail/14459)
+[116 學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第 1 階段備取生名單及報到注意事項 - 國立陽明交通大學資訊工程學系](https://www.cs.nycu.edu.tw/announcements/detail/14459)
 
 {{<collapse summary="報到狀況：正取有人放棄">}}
 
@@ -62,7 +62,7 @@ series: ["研究所推甄"]
 
 ### 2026-11-20T18:33:16+08:00
 
-[116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第2階段備取生名單及報到注意事項 - 國立陽明交通大學資訊工程學系](https://www.cs.nycu.edu.tw/announcements/detail/14464)
+[116 學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第 2 階段備取生名單及報到注意事項 - 國立陽明交通大學資訊工程學系](https://www.cs.nycu.edu.tw/announcements/detail/14464)
 
 {{<collapse summary="報到狀況：有一人放棄">}}
 
@@ -70,11 +70,11 @@ series: ["研究所推甄"]
 
 {{</collapse>}}
 
-> 這天交大，清大，台大都放榜，清大跟台大報到日期是11/24開始，所以希望會有人放棄吧
+> 這天交大，清大，台大都放榜，清大跟台大報到日期是 11/24 開始，所以希望會有人放棄吧
 
 ### 2026-11-30T13:41:28+08:00
 
-{{<collapse summary="報到狀況：7/7人報到">}}
+{{<collapse summary="報到狀況：7/7 人報到">}}
 
 ![報到狀況](https://blog-assets.hoshiyomi-dev.work/nycu-waitlist-2026-11-30.png)
 
