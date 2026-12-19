@@ -93,7 +93,7 @@ $$
 
 1. $d(x,y)\ge 0$, $d(x,y)=0$ 當且僅當 $x=y$
 2. $d(x,y)=d(y,x)$
-3. $d(x,z)+d(z,y)\le d(x,y)$
+3. $d(x,z)+d(z,y)\ge d(x,y)$
 
 則我們說$d$是$X$上的一個*距離(metric)*，且將序對$(X,d)$稱為*距離空間(metric space)*，通常寫為$X$。
 
