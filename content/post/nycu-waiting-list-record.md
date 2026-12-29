@@ -84,4 +84,4 @@ series: ["研究所推甄"]
 
 備取到 #3
 
-[116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第11階段備取生名單及報到注意事項 - 國立陽明交通大學資訊工程學系](https://www.cs.nycu.edu.tw/announcements/detail/14552)
+[116 學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第 11 階段備取生名單及報到注意事項 - 國立陽明交通大學資訊工程學系](https://www.cs.nycu.edu.tw/announcements/detail/14552)
